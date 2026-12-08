@@ -6,7 +6,7 @@
 
 - 🎮 **A team game project for university**: repo coming soon <!-- TODO: add the name, the engine/language, and the link once it is public -->
 - 🔐 Learning security hands-on: Kali Linux, IoT security testing, vulnerability assessment <!-- TODO: mention platforms you use, e.g. TryHackMe or Hack The Box, only if true -->
-- 🛠️ Cleaning up my older repos with proper READMEs and screenshots
+
 
 ## 🎮 Projects
 
