@@ -4,8 +4,9 @@
 
 ## 🔭 What I'm working on
 
-- 🎮 **A team game project for university**: repo coming soon <!-- TODO: add the name, the engine/language, and the link once it is public -->
-- 🔐 Learning security hands-on: Kali Linux, IoT security testing, vulnerability assessment <!-- TODO: mention platforms you use, e.g. TryHackMe or Hack The Box, only if true -->
+- 🎮 A graphic processing project
+- 🔐 Learning security hands-on: Kali Linux, IoT security testing, vulnerability assessment
+- 💻Solving LeetCode problems and HackTheBox courses
 
 
 ## 🎮 Projects
@@ -14,8 +15,8 @@
 |---|---|---|
 | [Burger Quest](https://github.com/PizzaRella16/Burger-Quest) | 2D desktop game where you play a chef in the King's Royal Kitchen. Hand-drawn characters and custom board rendering. | Java, SQL |
 | [FPGA Advertisement Animations](https://github.com/PizzaRella16/Advertisment---FPGA-project) | Advertisement-style animations running on a Basys 3 board. | VHDL, Vivado |
-| 16-bit MIPS CPU | Pipelined (5-stage) MIPS CPU with hazard handling. <!-- TODO: link when the repo is public --> | VHDL, FPGA |
-| File System Module | C command-line tool that parses custom binary files safely. <!-- TODO: link, and check university rules on publishing coursework --> | C, Linux |
+| 16-bit MIPS CPU | Pipelined (5-stage) MIPS CPU with hazard handling. <!-- link --> | VHDL, FPGA |
+| File System Module | C command-line tool that parses custom binary files safely. <!-- link --> | C, Linux |
 
 ## 🔐 Security
 
