@@ -16,7 +16,7 @@
 | [Burger Quest](https://github.com/PizzaRella16/Burger-Quest) | 2D desktop game where you play a chef in the King's Royal Kitchen. Hand-drawn characters and custom board rendering. | Java, SQL |
 | [FPGA Advertisement Animations](https://github.com/PizzaRella16/Advertisment---FPGA-project) | Advertisement-style animations running on a Basys 3 board. | VHDL, Vivado |
 | 16-bit MIPS CPU | Pipelined (5-stage) MIPS CPU with hazard handling. <!-- link --> | VHDL, FPGA |
-| File System Module | C command-line tool that parses custom binary files safely. <!-- link --> | C, Linux |
+| [File System Module](https://github.com/PizzaRella16/File-System-Module) | C command-line tool that parses custom binary files safely. <!-- link --> | C, Linux |
 
 ## 🔐 Security
 
